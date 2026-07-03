@@ -1,0 +1,6 @@
+{
+  "name": "ERP Estética Automotiva",
+  "description": "Sistema ERP SaaS completo e multi-tenant para Estética Automotiva, Lava Rápido, Detalhamento e Polimento Técnico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
